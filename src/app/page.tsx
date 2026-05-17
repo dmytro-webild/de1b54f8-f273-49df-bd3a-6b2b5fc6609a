@@ -31,66 +31,27 @@ export default function LandingPage() {
   <div id="nav" data-section="nav">
       <NavbarLayoutFloatingInline
       navItems={[
-        {
-          name: "الرئيسية",
-          id: "hero",
-        },
-        {
-          name: "من نحن",
-          id: "about",
-        },
-        {
-          name: "أسطولنا",
-          id: "fleet",
-        },
-        {
-          name: "آراء العملاء",
-          id: "testimonials",
-        },
-        {
-          name: "اتصل بنا",
-          id: "contact",
-        },
+        { name: "الرئيسية", id: "hero" },
+        { name: "من نحن", id: "about" },
+        { name: "أسطولنا", id: "fleet" },
+        { name: "آراء العملاء", id: "testimonials" },
+        { name: "اتصل بنا", id: "contact" },
       ]}
       brandName="القيادة الذهبية"
+      button={{ text: "احجز الآن", href: "#contact" }}
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroSplitDualMedia
-      background={{
-        variant: "gradient-bars",
-      }}
+      background={{ variant: "gradient-bars" }}
       title="القيادة الذهبية: رفيقك الفاخر في كل رحلة"
       description="تجربة استئجار سيارات لا مثيل لها في قلب عمّان. أسطول فاخر وخدمة سريعة تليق بتميزك."
       tag="تأجير سيارات فاخرة"
-      buttons={[
-        {
-          text: "احجز سيارتك الآن",
-          href: "#contact",
-        },
-      ]}
+      buttons={[{ text: "احجز سيارتك الآن", href: "#contact" }]}
       mediaItems={[
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/luxury-architecture-exterior-design_23-2151920912.jpg",
-          imageAlt: "luxury car rental amman premium",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/senior-business-man-talking-phone_1303-23561.jpg",
-          imageAlt: "luxury car rental amman premium",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/senior-man-car-showroom-choosing-car_1303-18968.jpg",
-          imageAlt: "Senior man in a car showroom choosing a car",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/side-view-man-working-as-valet_23-2150321022.jpg",
-          imageAlt: "Side view man working as valet",
-        },
-        {
-          imageSrc: "http://img.b2bpic.net/free-photo/stylish-elegant-couple-car-salon_1157-22016.jpg",
-          imageAlt: "Stylish and elegant couple in car salon",
-        },
+        { imageSrc: "http://img.b2bpic.net/free-photo/luxury-architecture-exterior-design_23-2151920912.jpg", imageAlt: "luxury car rental amman premium" },
+        { imageSrc: "http://img.b2bpic.net/free-photo/senior-business-man-talking-phone_1303-23561.jpg", imageAlt: "luxury car rental amman premium" }
       ]}
       mediaAnimation="slide-up"
       rating={5}
@@ -103,9 +64,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       title="نحن نصنع التميز"
       description={[
-        "في القيادة الذهبية، ندرك أن سيارتك هي جزء من حضورك. لذا نقدم أسطولاً مختاراً بعناية من أحدث الطرازات العالمية.",
-        "نلتزم بتقديم خدمة استثنائية تجعل رحلتك في الأردن سهلة ومريحة كما تتمنى.",
-      ]}
+        "في القيادة الذهبية، ندرك أن سيارتك هي جزء من حضورك. لذا نقدم أسطولاً مختاراً بعناية من أحدث الطرازات العالمية.",        "نلتزم بتقديم خدمة استثنائية تجعل رحلتك في الأردن سهلة ومريحة كما تتمنى."]}
     />
   </div>
 
@@ -116,27 +75,9 @@ export default function LandingPage() {
       gridVariant="two-columns-alternating-heights"
       useInvertedBackground={true}
       features={[
-        {
-          title: "صيانة دورية صارمة",
-          description: "جميع سياراتنا تخضع لفحوصات تقنية شاملة قبل تسليمها.",
-          imageSrc: "http://img.b2bpic.net/free-photo/mid-section-mechanic-preparing-check-list_1170-1309.jpg",
-          titleImageSrc: "http://img.b2bpic.net/free-photo/person-preparing-get-driver-license_23-2150167598.jpg",
-          buttonText: "اعرف المزيد",
-        },
-        {
-          title: "حجز رقمي سريع",
-          description: "نظام حجز وتوثيق إلكتروني يضمن اختصار الوقت.",
-          imageSrc: "http://img.b2bpic.net/free-photo/couple-using-tablet-car_23-2148693736.jpg",
-          titleImageSrc: "http://img.b2bpic.net/free-photo/distraught-man-making-phone-call-after-moving-into-new-home_637285-12434.jpg",
-          buttonText: "احجز الآن",
-        },
-        {
-          title: "خدمات توصيل مرنة",
-          description: "نصل إليك حيثما كنت في عمّان بأسطول حديث ومجهز.",
-          imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-valet-holding-key_23-2149901400.jpg",
-          titleImageSrc: "http://img.b2bpic.net/free-photo/side-view-working-back-car-using-silver-colored-laptop-senior-businessman_146671-14477.jpg",
-          buttonText: "تواصل معنا",
-        },
+        { title: "صيانة دورية صارمة", description: "جميع سياراتنا تخضع لفحوصات تقنية شاملة قبل تسليمها.", imageSrc: "http://img.b2bpic.net/free-photo/mid-section-mechanic-preparing-check-list_1170-1309.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/person-preparing-get-driver-license_23-2150167598.jpg", buttonText: "اعرف المزيد" },
+        { title: "حجز رقمي سريع", description: "نظام حجز وتوثيق إلكتروني يضمن اختصار الوقت.", imageSrc: "http://img.b2bpic.net/free-photo/couple-using-tablet-car_23-2148693736.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/distraught-man-making-phone-call-after-moving-into-new-home_637285-12434.jpg", buttonText: "احجز الآن" },
+        { title: "خدمات توصيل مرنة", description: "نصل إليك حيثما كنت في عمّان بأسطول حديث ومجهز.", imageSrc: "http://img.b2bpic.net/free-photo/full-shot-man-valet-holding-key_23-2149901400.jpg", titleImageSrc: "http://img.b2bpic.net/free-photo/side-view-working-back-car-using-silver-colored-laptop-senior-businessman_146671-14477.jpg", buttonText: "تواصل معنا" }
       ]}
       title="لماذا تختار القيادة الذهبية؟"
       description="نقدم خدمات شاملة تضمن لك الراحة والسرعة في كل تفصيل."
@@ -148,49 +89,11 @@ export default function LandingPage() {
       textboxLayout="split"
       gridVariant="asymmetric-60-wide-40-narrow"
       useInvertedBackground={false}
+      animationType="slide-up"
       products={[
-        {
-          id: "1",
-          name: "سيدان فاخرة (أبيض)",
-          price: "يبدأ من ٤٥ دينار",
-          variant: "فاخرة",
-          imageSrc: "http://img.b2bpic.net/free-photo/full-length-photo-attractive-young-woman-with-long-hair-walking-street-city-while-looking-away-city-lifestyle_132075-9101.jpg",
-        },
-        {
-          id: "2",
-          name: "سيدان رياضية (فضي)",
-          price: "يبدأ من ٥٥ دينار",
-          variant: "رياضية",
-          imageSrc: "http://img.b2bpic.net/free-photo/white-car-turning-city-street-modern-urban-motion_169016-69787.jpg",
-        },
-        {
-          id: "3",
-          name: "SUV دفع رباعي (أسود)",
-          price: "يبدأ من ٧٠ دينار",
-          variant: "عائلية",
-          imageSrc: "http://img.b2bpic.net/free-photo/woman-getting-taxi-car_23-2149149625.jpg",
-        },
-        {
-          id: "4",
-          name: "SUV حديثة (رمادي)",
-          price: "يبدأ من ٦٥ دينار",
-          variant: "حديثة",
-          imageSrc: "http://img.b2bpic.net/free-photo/that-how-success-looks-like-girl-modern-car-salon-daytime-indoors-buying-new-vehicle_146671-16555.jpg",
-        },
-        {
-          id: "5",
-          name: "كوبيه أنيقة (أزرق)",
-          price: "يبدأ من ٨٠ دينار",
-          variant: "أنيقة",
-          imageSrc: "http://img.b2bpic.net/free-photo/fashionable-image-pretty-seductive-girl-sitting-red-modern-sport-convertible-car_273443-2731.jpg",
-        },
-        {
-          id: "6",
-          name: "سيارة خارقة (أحمر)",
-          price: "طلب خاص",
-          variant: "خاصة",
-          imageSrc: "http://img.b2bpic.net/free-photo/handsome-man-choosing-car-show-room_1303-15207.jpg",
-        },
+        { id: "1", name: "سيدان فاخرة (أبيض)", price: "يبدأ من ٤٥ دينار", variant: "فاخرة", imageSrc: "http://img.b2bpic.net/free-photo/full-length-photo-attractive-young-woman-with-long-hair-walking-street-city-while-looking-away-city-lifestyle_132075-9101.jpg" },
+        { id: "2", name: "سيدان رياضية (فضي)", price: "يبدأ من ٥٥ دينار", variant: "رياضية", imageSrc: "http://img.b2bpic.net/free-photo/white-car-turning-city-street-modern-urban-motion_169016-69787.jpg" },
+        { id: "3", name: "SUV دفع رباعي (أسود)", price: "يبدأ من ٧٠ دينار", variant: "عائلية", imageSrc: "http://img.b2bpic.net/free-photo/woman-getting-taxi-car_23-2149149625.jpg" }
       ]}
       title="أسطولنا الفاخر"
       description="اختر من بين مجموعة واسعة من السيارات التي تناسب أسلوب حياتك ورحلتك."
@@ -201,15 +104,7 @@ export default function LandingPage() {
       <SocialProofOne
       textboxLayout="default"
       useInvertedBackground={true}
-      names={[
-        "عمّان للخدمات",
-        "شريك سفر دولي",
-        "وكالات سياحية",
-        "فنادق كبرى",
-        "شركات مؤتمرات",
-        "مكتب تنظيم رحلات",
-        "شركاء نقل دولي",
-      ]}
+      names={["عمّان للخدمات", "شريك سفر دولي", "وكالات سياحية", "فنادق كبرى", "شركات مؤتمرات", "مكتب تنظيم رحلات", "شركاء نقل دولي"]}
       title="شركاء النجاح"
       description="نفخر بتعاوننا مع كبرى المؤسسات والجهات التي تثق بخدماتنا."
     />
@@ -220,46 +115,8 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={false}
       testimonials={[
-        {
-          id: "1",
-          title: "خدمة رائعة",
-          quote: "تعامل راقٍ وأسعار ممتازة. شكراً للأخ محمود وفريق العمل.",
-          name: "نور عمرو",
-          role: "عميل متميز",
-          imageSrc: "http://img.b2bpic.net/free-photo/man-is-giving-car-key-somebody_1150-6201.jpg",
-        },
-        {
-          id: "2",
-          title: "استقبال مميز",
-          quote: "استقبال رائع، سيارات نظيفة وتعامُل احترافي جداً.",
-          name: "خيري حدود",
-          role: "عميل",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-fashionable-man-with-stylish-hairstyle-black-shirt-beige-shirt-posing-with-sunglasses-looking-into-camera_197531-27513.jpg",
-        },
-        {
-          id: "3",
-          title: "فريق محترم",
-          quote: "شباب قمة في الاحترام وتعامل مميز، شركة تستحق الثقة.",
-          name: "محمد صلاح",
-          role: "رجل أعمال",
-          imageSrc: "http://img.b2bpic.net/free-photo/attractive-blond-business-woman-white-shirt-eyeglasses-crossed-arms-grey-background_613910-11786.jpg",
-        },
-        {
-          id: "4",
-          title: "التزام بالمواعيد",
-          quote: "دقة في المواعيد ومرونة في إجراءات الحجز، أنصح بهم دائماً.",
-          name: "سارة أحمد",
-          role: "سائحة",
-          imageSrc: "http://img.b2bpic.net/free-photo/financial-independent-woman-buying-new-car_23-2149571900.jpg",
-        },
-        {
-          id: "5",
-          title: "تجربة فاخرة",
-          quote: "أفضل خيار لتأجير السيارات في عمّان، أسطول متنوع جداً.",
-          name: "عمر خالد",
-          role: "زائر",
-          imageSrc: "http://img.b2bpic.net/free-photo/gorgeous-smiling-blonde-fashion-model-sits-white-suit-soft-armchair_8353-5476.jpg",
-        },
+        { id: "1", title: "خدمة رائعة", quote: "تعامل راقٍ وأسعار ممتازة. شكراً للأخ محمود وفريق العمل.", name: "نور عمرو", role: "عميل متميز", imageSrc: "http://img.b2bpic.net/free-photo/man-is-giving-car-key-somebody_1150-6201.jpg" },
+        { id: "2", title: "استقبال مميز", quote: "استقبال رائع، سيارات نظيفة وتعامُل احترافي جداً.", name: "خيري حدود", role: "عميل", imageSrc: "http://img.b2bpic.net/free-photo/happy-fashionable-man-with-stylish-hairstyle-black-shirt-beige-shirt-posing-with-sunglasses-looking-into-camera_197531-27513.jpg" }
       ]}
       title="آراء عملائنا"
       description="تجربتك هي مصدر إلهامنا، نسعد بما يشاركه عملاؤنا عن خدماتنا."
@@ -271,21 +128,8 @@ export default function LandingPage() {
       textboxLayout="split"
       useInvertedBackground={true}
       faqs={[
-        {
-          id: "1",
-          title: "ما هي الأوراق المطلوبة؟",
-          content: "رخصة قيادة سارية المفعول، بطاقة شخصية، وتأمين مؤقت.",
-        },
-        {
-          id: "2",
-          title: "هل يتوفر توصيل للمطار؟",
-          content: "نعم، نوفر خدمة التوصيل والاستلام من مطار الملكة علياء الدولي.",
-        },
-        {
-          id: "3",
-          title: "ماذا عن التأمين؟",
-          content: "نوفر خيارات تأمين شامل لضمان سلامتك وسلامة السيارة طوال فترة الإيجار.",
-        },
+        { id: "1", title: "ما هي الأوراق المطلوبة؟", content: "رخصة قيادة سارية المفعول، بطاقة شخصية، وتأمين مؤقت." },
+        { id: "2", title: "هل يتوفر توصيل للمطار؟", content: "نعم، نوفر خدمة التوصيل والاستلام من مطار الملكة علياء الدولي." }
       ]}
       title="أسئلة شائعة"
       description="نجيب على أهم استفساراتكم لضمان تجربة تأجير سلسة."
@@ -296,9 +140,7 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactCenter
       useInvertedBackground={false}
-      background={{
-        variant: "gradient-bars",
-      }}
+      background={{ variant: "gradient-bars" }}
       tag="تواصل معنا"
       title="احجز رحلتك القادمة الآن"
       description="فريقنا بانتظار تواصلك لتلبية كافة احتياجاتك في تأجير السيارات."
@@ -309,14 +151,8 @@ export default function LandingPage() {
   <div id="footer" data-section="footer">
       <FooterLogoReveal
       logoText="القيادة الذهبية"
-      leftLink={{
-        text: "سياسة الخصوصية",
-        href: "#",
-      }}
-      rightLink={{
-        text: "اتصل بنا: 0793101414",
-        href: "tel:0793101414",
-      }}
+      leftLink={{ text: "سياسة الخصوصية", href: "#" }}
+      rightLink={{ text: "اتصل بنا: 0793101414", href: "tel:0793101414" }}
     />
   </div>
       </ReactLenis>
